@@ -48,7 +48,7 @@ sol = optx.minimise(loss, randngd.ngd_solver(randngd.NystromNGD(metric)), params
 |---|---|---|
 | [**TT_for_GPE**](https://github.com/IvanBioli/TT_for_GPE) | Riemannian optimisation on low-rank tensor-train manifolds for Gross–Pitaevskii ground states | [arXiv:2609.37103](https://arxiv.org/abs/2609.37103) |
 | [**ldnets-tumor-inversion**](https://github.com/IvanBioli/ldnets-tumor-inversion) | Latent-dynamics surrogates for uncertainty-aware Bayesian inversion of tumor growth models | in preparation |
-| [**riemannian-spdmatrixeq**](https://github.com/IvanBioli/riemannian-spdmatrixeq) | Preconditioned low-rank Riemannian optimisation for SPD linear matrix equations | [*SISC* 47(2), 2025](https://doi.org/10.1137/24M1680429) |
+| [**riemannian-spdmatrixeq**](https://github.com/IvanBioli/riemannian-spdmatrixeq) | Preconditioned low-rank Riemannian optimisation for SPD linear matrix equations | [*SISC* 47(2), 2025](https://doi.org/10.1137/24M1688540) |
 
 The libraries above also come with papers: ssbroyden-optimistix, [arXiv:2603.10599](https://doi.org/10.48550/arXiv.2603.10599); randngd, [*CMAME* 464, 119456 (2027)](https://doi.org/10.1016/j.cma.2026.119456).
 
