@@ -47,7 +47,7 @@ sol = optx.minimise(loss, randngd.ngd_solver(randngd.NystromNGD(metric)), params
 | Repository | What it is | Paper |
 |---|---|---|
 | [**TT_for_GPE**](https://github.com/IvanBioli/TT_for_GPE) | Riemannian optimisation on low-rank tensor-train manifolds for Gross–Pitaevskii ground states | [arXiv:2609.37103](https://arxiv.org/abs/2609.37103) |
-| [**ldnets-tumor-inversion**](https://github.com/IvanBioli/ldnets-tumor-inversion) | Latent-dynamics surrogates for uncertainty-aware Bayesian inversion of tumor growth models | in preparation |
+| [**tumor-ldnet**](https://github.com/IvanBioli/tumor-ldnet) | Latent-dynamics surrogates for uncertainty-aware Bayesian inversion of tumor growth models | in preparation |
 | [**riemannian-spdmatrixeq**](https://github.com/IvanBioli/riemannian-spdmatrixeq) | Preconditioned low-rank Riemannian optimisation for SPD linear matrix equations | [*SISC* 47(2), 2025](https://doi.org/10.1137/24M1688540) |
 
 The libraries above also come with papers: ssbroyden-optimistix, [arXiv:2603.10599](https://doi.org/10.48550/arXiv.2603.10599); randngd, [*CMAME* 464, 119456 (2027)](https://doi.org/10.1016/j.cma.2026.119456).
@@ -62,7 +62,7 @@ The libraries above also come with papers: ssbroyden-optimistix, [arXiv:2603.105
 ## 🛠️ Open-source contributions
 
 - [patrick-kidger/optimistix](https://github.com/patrick-kidger/optimistix): fix of the sign of the Hestenes–Stiefel and Dai–Yuan β in nonlinear conjugate gradient ([#241](https://github.com/patrick-kidger/optimistix/pull/241), under review)
-- [pnkraemer/matfree](https://github.com/pnkraemer/matfree): randomly pivoted (block) partial Cholesky for low-rank approximation ([#295](https://github.com/pnkraemer/matfree/pull/295), under review)
+- [pnkraemer/matfree](https://github.com/pnkraemer/matfree): randomly pivoted (block) partial Cholesky for low-rank approximation ([#295](https://github.com/pnkraemer/matfree/pull/295), merged), and a fix to `assert_allclose` ignoring a custom rtol ([#298](https://github.com/pnkraemer/matfree/pull/298), merged)
 - [pymanopt/pymanopt](https://github.com/pymanopt/pymanopt): constant line searcher for fixed step sizes, stopping on a NaN gradient norm, and logging of the initial and final iterates ([#321](https://github.com/pymanopt/pymanopt/pull/321), [#322](https://github.com/pymanopt/pymanopt/pull/322), [#323](https://github.com/pymanopt/pymanopt/pull/323), under review)
 - [JuliaNLSolvers/Optim.jl](https://github.com/JuliaNLSolvers/Optim.jl): fix to preconditioner updates in nonlinear conjugate gradient (merged)
 - [NicolasBoumal/manopt](https://github.com/NicolasBoumal/manopt): new β-update rules for Riemannian conjugate gradient, after Sato (merged)
